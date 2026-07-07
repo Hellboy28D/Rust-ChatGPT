@@ -1,0 +1,16 @@
+[package]
+name = "RustOpenAi"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+hyper = { version = "1.10.1", features = ["full"] } # A fast and correct HTTP implementation for Rust.
+hyper-tls = "0.6.0" # Provides an HTTPS connector for use with hyper.
+tokio = { version = "1.52.3", features = ["full"] } # A runtime for writing reliable asynchronous functions with Rust.
+serde = { version = "1.0.228" } # serialization/deserialization to and from JSON.
+serde_derive = "1.0.228" # A macro for deriving serde::Serialize and serde::Deserialize (logic for structs).
+serde_json = "1.0.150" # For converting to and from JSON.
+spinners = "4.2.0" # For displaying a spinner while waiting for a response from the API.
+dotenv = "0.15.0" # For loading environment variables from a .env file.
